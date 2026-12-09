@@ -272,7 +272,7 @@ function Hero() {
           <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-[#4b5563]">
             A completely free KS3 STEM textbook designed to make physics and
             engineering enjoyable through real-world examples and hands-on
-            activities.
+            activities. New textbook releasing on New Year's.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <a
