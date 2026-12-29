@@ -611,13 +611,13 @@ function Footer() {
               Download
             </a>
             <a
-              href="mailto:hello@stem3.example"
+              href="mailto:info.stem3@gmail.com"
               className="text-[#374151] transition-colors hover:text-[#111111]"
             >
               Email
             </a>
             <a
-              href="#"
+              href="mailto:info.stem3@gmail.com"
               className="text-[#374151] transition-colors hover:text-[#111111]"
             >
             </a>
