@@ -394,21 +394,23 @@ function Inside() {
 }
 
 function Why() {
-  const items = [
-    {
-      title: "Real-world engineering",
-      desc: "Every concept we use is anchored in something you can see, touch, or build: from race cars to wind turbines.",
-      Icon: Icons.Check,
-    },
-    {
-      title: "Hands-on experiments",
-      desc: "We use practical activities you can run at home or in a classroom using accessible materials.",
-    },
-    {
-      title: "Completely free",
-      desc: "No signup. No paywall. No advertisements. Just a free download for instant access to a free STEM textbook.",
-    },
-  ];
+const items = [
+  {
+    title: "Real-world engineering",
+    desc: "Every concept we use is anchored in something you can see, touch, or build: from race cars to wind turbines.",
+    Icon: Icons.Check,
+  },
+  {
+    title: "Hands-on experiments",
+    desc: "We use practical activities you can run at home or in a classroom using accessible materials.",
+    Icon: Icons.Check,
+  },
+  {
+    title: "Completely free",
+    desc: "No signup. No paywall. No advertisements. Just a free download for instant access to a free STEM textbook.",
+    Icon: Icons.Check,
+  },
+];
   return (
     <section id="about" className="bg-[#f7f7f5]">
       <div className="container-page py-20 md:py-28">
